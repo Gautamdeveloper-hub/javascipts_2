@@ -5,3 +5,15 @@ console.log("this is a javascript course")
 for(let i=1;i<=50; i++){
   console.log(i)
 } 
+
+let obj ={
+  name:"gautam",
+  role:"Full stack developer",
+  company:"gautamTech"
+}
+
+for (const key in obj) {
+  const element = obj[key];
+  console.log(key, obj)
+
+}
