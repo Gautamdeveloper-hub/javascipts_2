@@ -12,8 +12,15 @@ let obj ={
   company:"gautamTech"
 }
 
+
 for (const key in obj) {
   const element = obj[key];
   console.log(key, obj)
 
+}
+
+// for of loop
+for (const c of "gautam") {
+  console.log(c)
+  
 }
